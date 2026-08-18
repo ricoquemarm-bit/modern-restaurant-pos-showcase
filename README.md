@@ -4,15 +4,11 @@
 
 A portfolio-safe restaurant operations concept connecting table service, active orders, menu modifiers, kitchen production, split-payment workflows, staff visibility, and daily sales.
 
-## Product preview
+## Matching interface details
 
-| Point of sale | Floor plan |
+| Service and order controls | Kitchen and sales operations |
 | --- | --- |
-| ![Restaurant POS](screenshots/pos.png) | ![Restaurant floor plan](screenshots/floor.png) |
-| Kitchen display | Order management |
-| ![Kitchen display](screenshots/kitchen.png) | ![Order management](screenshots/orders.png) |
-
-![Restaurant reports](screenshots/reports.png)
+| ![Restaurant interface top](screenshots/interface-top.png) | ![Restaurant interface bottom](screenshots/interface-bottom.png) |
 
 ## Architecture
 
