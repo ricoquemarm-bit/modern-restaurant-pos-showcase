@@ -1,5 +1,7 @@
 # Modern Restaurant POS — Portfolio Showcase
 
+![Exact dashboard shown on Rico Integration](screenshots/portfolio-preview.png)
+
 A portfolio-safe restaurant operations concept connecting table service, active orders, menu modifiers, kitchen production, split-payment workflows, staff visibility, and daily sales.
 
 ## Product preview
